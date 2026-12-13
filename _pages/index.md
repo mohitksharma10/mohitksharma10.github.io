@@ -10,7 +10,7 @@ author_profile: true
 
 # About
 
-I am a Junior Researcher (Contract Researcher) at [CERES – Chemical Engineering and Renewable Resources for Sustainability](https://www.uc.pt/ceres/), Department of Chemical Engineering, University of Coimbra, Portugal, funded by the Foundation for Science and Technology (FCT).
+I am a Researcher at [CERES – Chemical Engineering and Renewable Resources for Sustainability](https://www.uc.pt/ceres/), Department of Chemical Engineering, University of Coimbra, Portugal.
 
 **Current work**
 
