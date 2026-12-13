@@ -12,7 +12,7 @@ author_profile: true
 
 I am a Researcher at [CERES – Chemical Engineering and Renewable Resources for Sustainability](https://www.uc.pt/ceres/), Department of Chemical Engineering, University of Coimbra, Portugal.
 
-**Current work**
+**Current work (2023-2026)**
 
 At University of Coimbra, I work on replacing plastics in food packaging with bio-based polymers under the *From Fossil to Forest* project, in collaboration with [The Navigator Company](https://thenavigatorcompany.com/), [RAIZ](https://raiz-iifp.pt/#), [EMBA](https://www.emba.pt/pt), [Roclayer](https://roclayer.com/en/), and [Bolseira](https://www.abolseira.com/). I've developed strategies to enhance the reinforcing effect of lignin-containing microfibrillated cellulose (LMFC) under industrial conditions, significantly improving the mechanical performance of flexible packaging-grade papers, with industrial partners now assessing scale-up. I'm also developing stretigies to expand the use of other biobased materials in food packaging; combined with LMFC, this shows strong potential to improve both strength and barrier properties while supporting circular-economy principles.
 
