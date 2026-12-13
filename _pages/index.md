@@ -18,7 +18,7 @@ At University of Coimbra, I work on replacing plastics in food packaging with bi
 
 I'm also part of the winning team for the 7th Edition Seed Projects for Interdisciplinary Research (Fundação Santander, Portugal): **"Ligold"** (2026–2027, €20,000), a multidisciplinary UC project using lignin-based materials to recover gold from electronic waste.
 
-**PhD (Oct 2018 – March 2023)**
+**PhD (2018 – 2023)**
 
 I completed my PhD in Chemical Engineering at UC, developed in close collaboration with the Portuguese paper industry (particularly The Navigator Company) within the [Inpactus](https://www.uc.pt/spgi/dpa/projetos-cof-ue/inpactus/) project. My [thesis](https://hdl.handle.net/10316/114397) focused on bio-based coatings to improve paper printing and barrier properties, including a novel transesterification route for corn starch functionalization and sustainable coating systems based on modified starch, nanocellulose, and rheology modifiers.
 
