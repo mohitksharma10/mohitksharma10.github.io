@@ -43,8 +43,5 @@ This industrial grounding still shapes how I approach research and problem-solvi
 
 11 peer-reviewed articles (5 as first author), 2 patented technologies with national, European, and international filings, and 13 international conference presentations. I review for high-impact journals, have collaborated with researchers from Complutense University of Madrid, INIA–CSIC Madrid, Universitat de Girona, and Instituto de Tecnología Celulósica (Argentina), and take part in science communication such as European Researchers' Night.
 
-**Beyond the lab**
-
-I enjoy being active outdoors and spending time with my toddler, along with travelling, practicing yoga, and playing cricket.
 
 
