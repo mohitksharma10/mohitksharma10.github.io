@@ -32,10 +32,11 @@ Before my PhD, I worked four years in the Indian pulp and paper industry:
 
 This industrial grounding still shapes how I approach research and problem-solving today.
 
-**Education (2008-2014 and 2018-2023)**
+**Master of Technology (2012-2014)**
 
-- PhD, Chemical Engineering, University of Coimbra (Oct 2018 – March 2023)
 - M.Tech, Pulp and Paper Engineering, IIT Roorkee (2012–2014) — MHRD/Government of India scholarship. Ranked among top students and awarded a DAAD scholarship for my Master's thesis as a visiting scholar at TU Darmstadt, Germany, researching photoreactive polymers to improve paper wet strength.
+
+**Master of Technology (2012-2014)**
 - B.Tech, Biotechnology, Vellore Institute of Technology (2012)
 
 **Research output & service**
