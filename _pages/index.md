@@ -34,10 +34,10 @@ This industrial grounding still shapes how I approach research and problem-solvi
 
 **Master of Technology (2012-2014)**
 
-- M.Tech, Pulp and Paper Engineering, IIT Roorkee (2012–2014) — MHRD/Government of India scholarship. Ranked among top students and awarded a DAAD scholarship for my Master's thesis as a visiting scholar at TU Darmstadt, Germany, researching photoreactive polymers to improve paper wet strength.
+- Pulp and Paper Engineering, IIT Roorkee (2012–2014) — MHRD/Government of India scholarship. Ranked among top students and awarded a DAAD scholarship for my Master's thesis as a visiting scholar at TU Darmstadt, Germany, researching photoreactive polymers to improve paper wet strength.
 
-**Master of Technology (2012-2014)**
-- B.Tech, Biotechnology, Vellore Institute of Technology (2012)
+**Bachelor of Technology (2008-2012)**
+- Biotechnology, Vellore Institute of Technology (2012)
 
 **Research output & service**
 
